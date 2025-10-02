@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Study Planner</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="planner-container">
+        <h1>Smart Study Planner</h1>
+        <div class="add-task">
+            <input type="text" id="taskName" placeholder="Enter task name">
+            <input type="date" id="taskDate">
+            <select id="taskPriority">
+                <option value="High">High Priority</option>
+                <option value="Medium">Medium Priority</option>
+                <option value="Low">Low Priority</option>
+            </select>
+            <button id="addBtn"><i class="fas fa-plus"></i> Add Task</button>
+        </div>
+        <input type="text" id="searchTask" placeholder="Search tasks...">
+        <div class="task-list" id="taskList"></div>
+        <div class="progress-container">
+            <h3>Overall Progress</h3>
+            <div class="progress-bar">
+                <div id="progressFill"></div>
+            </div>
+            <span id="progressPercent">0%</span>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
